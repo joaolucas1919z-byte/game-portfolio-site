@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GameVerse Studio — Portfólio</title>
+  <meta name="description" content="Estúdio indie focado em experiências intensas e cinematográficas em mundos sombrios e pós-apocalípticos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="GameVerse Studio">
+        <span class="logo" aria-hidden="true"></span>
+        <span>GameVerse Studio</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <div class="menu" role="navigation" aria-label="Menu principal">
+        <a href="index.html">Home</a>
+        <a href="about.html">Sobre</a>
+        <a href="services.html">Jogos</a>
+        <a href="gallery.html">Galeria</a>
+        <a href="contact.html" class="active">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+<section class="section">
+  <div class="container">
+    <h2 class="reveal">Contato</h2>
+    <p class="lead reveal">Curtiu o estilo? Fala com a gente para colaborações, <em>freelance</em> ou orçamentos.</p>
+
+    <!--
+      FORMULÁRIO: usa FormSubmit (funciona no GitHub Pages sem backend).
+      IMPORTANTE: Substitua SEU_EMAIL_AQUI pelo seu e-mail de recebimento.
+      Docs: https://formsubmit.co/
+    -->
+    <form class="form reveal" action="https://formsubmit.co/SEU_EMAIL_AQUI" method="POST">
+      <!-- Anti-bot -->
+      <input type="text" name="_honey" style="display:none">
+      <input type="hidden" name="_captcha" value="true">
+      <!-- Após envio, redireciona para thanks.html (criada neste projeto) -->
+      <input type="hidden" name="_next" value="https://SEU_USUARIO.github.io/game-portfolio-site/thanks.html">
+
+      <div class="row" style="gap:14px">
+        <input class="input" type="text" name="nome" placeholder="Seu nome" required>
+        <input class="input" type="email" name="email" placeholder="Seu e-mail" required>
+      </div>
+      <input class="input" type="text" name="assunto" placeholder="Assunto" required>
+      <textarea class="textarea" name="mensagem" placeholder="Mensagem" required></textarea>
+      <button class="button" type="submit">Enviar mensagem</button>
+      <p class="muted">Ao enviar, você concorda em ser contatado por e-mail.</p>
+    </form>
+
+    <div class="section">
+      <h3>Outros canais</h3>
+      <p class="muted">Discord: @gameversestudio &middot; Twitter/X: @gameversestudio</p>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container row" style="justify-content:space-between">
+      <div>&copy; <span id="year"></span> GameVerse Studio. Todos os direitos reservados.</div>
+      <div class="row">
+        <span class="badge">Dark &amp; Moody</span>
+        <span class="badge">Neon Vibes</span>
+        <span class="badge">Cinematic</span>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+  <button class="back-to-top" aria-label="Voltar ao topo">↑</button>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GameVerse Studio — Portfólio</title>
+  <meta name="description" content="Estúdio indie focado em experiências intensas e cinematográficas em mundos sombrios e pós-apocalípticos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="GameVerse Studio">
+        <span class="logo" aria-hidden="true"></span>
+        <span>GameVerse Studio</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <div class="menu" role="navigation" aria-label="Menu principal">
+        <a href="index.html">Home</a>
+        <a href="about.html">Sobre</a>
+        <a href="services.html">Jogos</a>
+        <a href="gallery.html">Galeria</a>
+        <a href="contact.html" class="active">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+<section class="section">
+  <div class="container">
+    <h2 class="reveal">Jogos & Serviços</h2>
+    <p class="lead reveal">Prototipação, direção de arte, design narrativo, trilha original e <em>QA</em> de experiência.</p>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=1200&auto=format&fit=crop" alt="Personagem andando em ruínas">
+        </div>
+        <h3>Expedition 33</h3>
+        <p>Loop mortal entre capítulos — administre moral, escassez e risco. Coop opcional e finais alternativos.</p>
+      </div>
+      <div class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1520975922203-b0f3f4b37aed?q=80&w=1400&auto=format&fit=crop" alt="Cidade ao entardecer com neblina">
+        </div>
+        <h3>Long Road</h3>
+        <p>Drama íntimo em cenários pós-catástrofe. Crafting tenso, furtividade e confrontos impactantes.</p>
+      </div>
+      <div class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500316128039-b8046dc6d8f1?q=80&w=1200&auto=format&fit=crop" alt="Laboratório escuro e misterioso">
+        </div>
+        <h3>Patient Zero</h3>
+        <p>Horror investigativo. Cada pista abre rotas e desafios de sobrevivência emergente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container row" style="justify-content:space-between">
+      <div>&copy; <span id="year"></span> GameVerse Studio. Todos os direitos reservados.</div>
+      <div class="row">
+        <span class="badge">Dark &amp; Moody</span>
+        <span class="badge">Neon Vibes</span>
+        <span class="badge">Cinematic</span>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+  <button class="back-to-top" aria-label="Voltar ao topo">↑</button>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

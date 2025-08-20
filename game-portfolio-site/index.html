@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GameVerse Studio — Portfólio</title>
+  <meta name="description" content="Estúdio indie focado em experiências intensas e cinematográficas em mundos sombrios e pós-apocalípticos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="GameVerse Studio">
+        <span class="logo" aria-hidden="true"></span>
+        <span>GameVerse Studio</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+      <div class="menu" role="navigation" aria-label="Menu principal">
+        <a href="index.html">Home</a>
+        <a href="about.html">Sobre</a>
+        <a href="services.html">Jogos</a>
+        <a href="gallery.html">Galeria</a>
+        <a href="contact.html" class="active">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="tag">Novo: projeto "Clair Obscure vibes"</div>
+      <h1>Experiências intensas em mundos sombrios</h1>
+      <p>Somos um estúdio indie que cria jogos narrativos com clima de <em>clair-obscure</em> e tensão digna de sobrevivência.
+      Influências: jornadas emotivas, escolhas difíceis e combate tático.</p>
+      <div class="row">
+        <a class="button" href="services.html">Ver nossos jogos</a>
+        <a class="button ghost" href="about.html">Conheça o estúdio</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-media">
+        <!-- Slider com três cenas temáticas. Use imagens livres (Unsplash) -->
+        <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1612036782428-0e45c7d59ca1?q=80&w=1600&auto=format&fit=crop');"></div>
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1600&auto=format&fit=crop');"></div>
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop');"></div>
+      </div>
+      <div class="slider-dots">
+        <button class="dot active" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+        <button class="dot" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h2 class="reveal">Destaques</h2>
+    <p class="lead reveal">Títulos focados em narrativa densa, ambientação pesada e mecânicas de sobrevivência.</p>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1520975922203-b0f3f4b37aed?q=80&w=1400&auto=format&fit=crop" alt="Cidade em ruínas ao entardecer">
+        </div>
+        <h3>Expedition 33</h3>
+        <p>Um esquadrão enfrenta ciclos letais em um mundo pintado por luz e sombra. Decisões pesam, recursos contam.</p>
+      </article>
+      <article class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1400&auto=format&fit=crop" alt="Estrada deserta com clima melancólico">
+        </div>
+        <h3>Long Road</h3>
+        <p>Uma dupla atravessa territórios hostis em busca de cura e humanidade, onde cada encontro muda o final.</p>
+      </article>
+      <article class="card reveal">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1455218873509-8097305ee378?q=80&w=1400&auto=format&fit=crop" alt="Laboratório abandonado e misterioso">
+        </div>
+        <h3>Patient Zero</h3>
+        <p>Investigue uma instalação tomada por mutações. Furtividade, improviso e coragem são sua munição real.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+  <footer class="footer">
+    <div class="container row" style="justify-content:space-between">
+      <div>&copy; <span id="year"></span> GameVerse Studio. Todos os direitos reservados.</div>
+      <div class="row">
+        <span class="badge">Dark &amp; Moody</span>
+        <span class="badge">Neon Vibes</span>
+        <span class="badge">Cinematic</span>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+  <button class="back-to-top" aria-label="Voltar ao topo">↑</button>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
